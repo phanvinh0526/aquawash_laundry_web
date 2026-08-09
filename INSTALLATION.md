@@ -28,7 +28,7 @@ cp .env.example .env
 ```env
 PORT=3000
 DOMAIN=aquawashservices.com.au
-NPM_NETWORK=npm_default
+NPM_NETWORK=web-network
 RESEND_API_KEY=re_xxxxxxxx
 GOOGLE_MAPS_API_KEY=your_google_maps_key
 FROM_EMAIL="AquaWash Services <bookings@aquawashservices.com.au>"
@@ -52,6 +52,24 @@ docker compose logs -f aquawash_laundry_web
 | Forward port       | `3000`                                                   |
 | Websockets support | Enabled                                                  |
 | TLS                | Request a new Let's Encrypt certificate and force SSL    |
+
+### Enable HTTPS with Let's Encrypt
+
+DNS must resolve to the VPS and inbound ports 80 and 443 must be open before
+requesting the certificate.
+
+1. In NPM, open **Hosts → Proxy Hosts** and edit the AquaWash proxy host.
+2. On **Details**, keep the scheme as `http`. This is the private connection
+   from NPM to the container; the public connection will still use HTTPS.
+3. Open **SSL**, choose **Request a new SSL Certificate**, enter an email
+   address, and accept the Let's Encrypt terms.
+4. Enable **Force SSL** and **HTTP/2 Support**, then save.
+5. Open `http://aquawashservices.com.au`. NPM should redirect it to
+   `https://aquawashservices.com.au`.
+
+Do not publish container port 3000 or install a certificate inside the
+application container. NPM terminates TLS and renews the certificate
+automatically. Enable HSTS only after HTTPS works correctly.
 
 ## Verification
 

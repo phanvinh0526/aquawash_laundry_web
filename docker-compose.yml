@@ -31,5 +31,5 @@ services:
 networks:
   npm_proxy:
     external: true
-    # Change NPM_NETWORK if the Proxy Manager project uses a different name.
-    name: ${NPM_NETWORK:-npm_default}
+    # Shared by Nginx Proxy Manager, Odoo, Hermes, and this website.
+    name: ${NPM_NETWORK:-web-network}
