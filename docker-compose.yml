@@ -1,0 +1,35 @@
+services:
+  aquawash_laundry_web:
+    build:
+      # Local checkout by default. For Hostinger Docker Manager (which only
+      # downloads this compose file, not the repo), set BUILD_CONTEXT to the
+      # git URL so Docker clones and builds it, e.g.
+      #   BUILD_CONTEXT=https://github.com/phanvinh0526/aquawash_laundry_web.git
+      context: ${BUILD_CONTEXT:-.}
+    image: aquawash_laundry_web:latest
+    # The image only exists locally, built from source in a separate build
+    # phase (Hostinger Docker Manager clones the repo and builds there, then
+    # runs `up` from a dir that has no Dockerfile). "never" makes `up` reuse
+    # the locally built image instead of pulling from Docker Hub ("pull access
+    # denied") or rebuilding without a Dockerfile ("failed to read dockerfile").
+    pull_policy: never
+    container_name: aquawash_laundry_web
+    restart: unless-stopped
+    environment:
+      NODE_ENV: production
+      HOST: 0.0.0.0
+      PORT: ${PORT:-3000}
+      RESEND_API_KEY: ${RESEND_API_KEY:-}
+      GOOGLE_MAPS_API_KEY: ${GOOGLE_MAPS_API_KEY:-}
+      FROM_EMAIL: ${FROM_EMAIL:-AquaWash Services <onboarding@resend.dev>}
+      ADMIN_EMAIL: ${ADMIN_EMAIL:-admin@aquawashservices.com.au}
+    # Nginx Proxy Manager reaches the app over this shared Docker network.
+    # No host ports are published, so HTTPS can only terminate at the proxy.
+    networks:
+      - npm_proxy
+
+networks:
+  npm_proxy:
+    external: true
+    # Change NPM_NETWORK if the Proxy Manager project uses a different name.
+    name: ${NPM_NETWORK:-npm_default}

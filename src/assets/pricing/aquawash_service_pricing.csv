@@ -1,0 +1,21 @@
+key,item,unit,price
+wdfFull,Full service,kg,0
+foldOnly,Folding only,kg,0
+kingBlanket,King blanket,item,0
+doonaSingle,Doona — single size,item,0
+doonaDouble,Doona — double / king size,item,0
+tablecloth15,Tablecloth (up to 1.5m),item,0
+tablecloth22,Tablecloth (up to 2.2m),item,0
+pillow,Pillow,item,0
+ironTshirt,"T-shirts, shorts, skirts, jeans",item,0
+ironShirt,"Business shirts, blouses, dresses",item,0
+ironComplex,Complex dresses (maxi pleating),item,0
+ironBedSingle,Single bedsheet,item,0
+ironBedDouble,Double bedsheet,item,0
+ironBedKing,King bedsheet,item,0
+wiPillowcase,Pillowcase,item,0
+wiBathTowel,Bath towel,item,0
+wiHandTowel,Hand towel,item,0
+dc1,Dry-clean — 1 piece,item,0
+dc2,Dry-clean — 2 pieces (suit),item,0
+garmentBag,Garment bag,item,0

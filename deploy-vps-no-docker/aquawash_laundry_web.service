@@ -1,0 +1,26 @@
+# /etc/systemd/system/aquawash_laundry_web.service
+#
+# Node app for aquawashservices.com.au. Copy to systemd, set secrets below,
+# then: sudo systemctl daemon-reload && sudo systemctl enable --now aquawash_laundry_web
+#
+# WorkingDirectory must match the nginx proxy target and your rsync deploy path.
+
+[Unit]
+Description=AquaWash Services Node app
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/var/www/aquawash_laundry_web
+Environment=NODE_ENV=production
+Environment=PORT=3000
+Environment=RESEND_API_KEY=re_xxxxxxxx
+Environment=GOOGLE_MAPS_API_KEY=your_google_maps_key
+Environment="FROM_EMAIL=AquaWash Services <bookings@aquawashservices.com.au>"
+Environment=ADMIN_EMAIL=admin@aquawashservices.com.au
+ExecStart=/usr/bin/node /var/www/aquawash_laundry_web/server.js
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

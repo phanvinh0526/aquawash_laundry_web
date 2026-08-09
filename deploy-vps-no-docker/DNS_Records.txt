@@ -1,0 +1,8 @@
+; AquaWash Services website DNS reference
+; Configure these values at the DNS provider after confirming the VPS address.
+; Preserve any existing MX, TXT, and unrelated application records.
+
+aquawashservices.com.au.      IN A     <VPS_IPV4_ADDRESS>
+www.aquawashservices.com.au.  IN A     <VPS_IPV4_ADDRESS>
+
+; Do not request the TLS certificate until both names resolve to the VPS.
