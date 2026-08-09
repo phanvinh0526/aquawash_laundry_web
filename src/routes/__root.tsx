@@ -1,7 +1,8 @@
 import { Outlet, Link, createRootRoute, HeadContent, Scripts } from "@tanstack/react-router";
 
 import appCss from "../styles.css?url";
-import favicon from "../assets/favicon.svg?url";
+import favicon from "../assets/favicon.png?url";
+import favicon32 from "../assets/favicon-32.png?url";
 
 function NotFoundComponent() {
   return (
@@ -64,7 +65,14 @@ export const Route = createRootRoute({
     links: [
       {
         rel: "icon",
-        type: "image/svg+xml",
+        type: "image/png",
+        sizes: "32x32",
+        href: favicon32,
+      },
+      {
+        rel: "icon",
+        type: "image/png",
+        sizes: "256x256",
         href: favicon,
       },
       {
