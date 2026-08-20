@@ -1,4 +1,4 @@
-; AquaWash Services website DNS reference
+; AquaWash Kensington website DNS reference
 ; Configure these values at the DNS provider after confirming the VPS address.
 ; Preserve any existing MX, TXT, and unrelated application records.
 

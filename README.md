@@ -1,4 +1,4 @@
-# AquaWash Services website
+# AquaWash Kensington website
 
 The marketing and booking website for [aquawashservices.com.au](https://aquawashservices.com.au).
 
@@ -6,7 +6,7 @@ The site is built with TanStack Start, React, TypeScript, and Tailwind CSS. It p
 
 ## Business profile
 
-- **Business:** AquaWash Services
+- **Business:** AquaWash Kensington
 - **Tagline:** Fresh. Reliable. Professional.
 - **Address:** 194 Bellair St, Kensington VIC 3031
 - **Phone:** 0424 110 331

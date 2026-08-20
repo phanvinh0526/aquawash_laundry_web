@@ -609,14 +609,14 @@ function Step2({
                 request.
               </li>
               <li>
-                AquaWash Services will confirm service availability, timing, and your quote before
+                AquaWash Kensington will confirm service availability, timing, and your quote before
                 the booking is accepted.
               </li>
               <li>
-                Any applicable payment arrangements are confirmed directly with AquaWash Services.
+                Any applicable payment arrangements are confirmed directly with AquaWash Kensington.
               </li>
               <li>
-                Contact AquaWash Services as soon as possible if your requested booking details
+                Contact AquaWash Kensington as soon as possible if your requested booking details
                 change.
               </li>
             </ul>

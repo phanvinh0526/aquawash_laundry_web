@@ -1,6 +1,6 @@
 # Native VPS deployment
 
-This deployment runs AquaWash Services directly on a VPS with Node.js, systemd, nginx, and certbot.
+This deployment runs AquaWash Kensington directly on a VPS with Node.js, systemd, nginx, and certbot.
 
 ## Prerequisites
 

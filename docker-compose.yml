@@ -21,7 +21,7 @@ services:
       PORT: ${PORT:-3000}
       RESEND_API_KEY: ${RESEND_API_KEY:-}
       GOOGLE_MAPS_API_KEY: ${GOOGLE_MAPS_API_KEY:-}
-      FROM_EMAIL: ${FROM_EMAIL:-AquaWash Services <onboarding@resend.dev>}
+      FROM_EMAIL: ${FROM_EMAIL:-AquaWash Kensington <onboarding@resend.dev>}
       ADMIN_EMAIL: ${ADMIN_EMAIL:-admin@aquawashservices.com.au}
     # Nginx Proxy Manager reaches the app over this shared Docker network.
     # No host ports are published, so HTTPS can only terminate at the proxy.

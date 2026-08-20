@@ -6,7 +6,7 @@ import { z } from "zod";
 const ADMIN_EMAIL = process.env.ADMIN_EMAIL ?? "admin@aquawashservices.com.au";
 // Sender must be on a domain verified in Resend.
 // Display names with apostrophes or commas must be quoted: "Company Name" <email@domain.com>
-const FROM_EMAIL = process.env.FROM_EMAIL ?? "AquaWash Services <bookings@aquawashservices.com.au>";
+const FROM_EMAIL = process.env.FROM_EMAIL ?? "AquaWash Kensington <bookings@aquawashservices.com.au>";
 
 /** Resend rejects unquoted display names that contain `'`, `,`, etc. */
 function normalizeFromEmail(from: string): string {
@@ -78,7 +78,7 @@ function buildEmailHtml(b: z.infer<typeof BookingSchema>, id: string): string {
         ${b.deliveryInstructions ? row("Delivery Instructions", b.deliveryInstructions) : ""}
       </table>
       <div style="padding:16px 24px;background:#f1f5f9;color:#64748b;font-size:12px;">
-        Submitted via the AquaWash Services website booking form.
+        Submitted via the AquaWash Kensington website booking form.
       </div>
     </div>
   </body></html>`;

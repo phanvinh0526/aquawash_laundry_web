@@ -1,6 +1,6 @@
 # Docker VPS installation
 
-Deploy AquaWash Services behind Nginx Proxy Manager (NPM). NPM owns ports 80 and 443; this application joins its shared Docker network and is reached by container name on port 3000.
+Deploy AquaWash Kensington behind Nginx Proxy Manager (NPM). NPM owns ports 80 and 443; this application joins its shared Docker network and is reached by container name on port 3000.
 
 ## DNS prerequisite
 
@@ -31,7 +31,7 @@ DOMAIN=aquawashservices.com.au
 NPM_NETWORK=web-network
 RESEND_API_KEY=re_xxxxxxxx
 GOOGLE_MAPS_API_KEY=your_google_maps_key
-FROM_EMAIL="AquaWash Services <bookings@aquawashservices.com.au>"
+FROM_EMAIL="AquaWash Kensington <bookings@aquawashservices.com.au>"
 ADMIN_EMAIL=admin@aquawashservices.com.au
 ```
 

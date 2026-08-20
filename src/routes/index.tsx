@@ -1,7 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { BookingModal } from "@/components/BookingModal";
-import aquaWashLogo from "@/assets/aquawash-services-logo.svg?url";
+import aquaWashIcon from "@/assets/aquawash-kensington-icon.png?url";
+import aquaWashLogo from "@/assets/aquawash-kensington-logo.svg?url";
 import { calcGroups, formatPrice, getPriceByKey } from "@/lib/service-pricing";
 import {
   Shirt,
@@ -32,10 +33,10 @@ export const Route = createFileRoute("/")({
   component: Index,
   head: () => ({
     meta: [
-      { title: "AquaWash Services | Fresh. Reliable. Professional." },
+      { title: "AquaWash Kensington | Fresh. Reliable. Professional." },
       {
         name: "description",
-        content: "AquaWash Services provides professional laundry care from Kensington, Victoria.",
+        content: "AquaWash Kensington provides professional laundry care from Kensington, Victoria.",
       },
     ],
   }),
@@ -218,7 +219,7 @@ const testimonialVideos: { handle: string; videoUrl: string; thumbnail: string }
 const faqs = [
   {
     q: "How do I receive a quote?",
-    a: "Use the booking form to tell us about your requirements. AquaWash Services will confirm the applicable services and quote before your booking proceeds.",
+    a: "Use the booking form to tell us about your requirements. AquaWash Kensington will confirm the applicable services and quote before your booking proceeds.",
   },
   {
     q: "When will my laundry be ready?",
@@ -226,7 +227,7 @@ const faqs = [
   },
   {
     q: "Which areas do you service?",
-    a: "Service availability is confirmed for each booking. Contact AquaWash Services with your address and preferred collection time.",
+    a: "Service availability is confirmed for each booking. Contact AquaWash Kensington with your address and preferred collection time.",
   },
   {
     q: "Do you handle delicate fabrics?",
@@ -271,7 +272,7 @@ function PriceCalculator({ onBook }: { onBook: () => void }) {
         <div className="min-w-0">
           <h3 className="text-lg font-bold text-deep-blue sm:text-xl">Build Your Quote</h3>
           <p className="text-sm text-muted-foreground">
-            Select the services you need. AquaWash Services will confirm your quote.
+            Select the services you need. AquaWash Kensington will confirm your quote.
           </p>
         </div>
       </div>
@@ -336,7 +337,7 @@ function PriceCalculator({ onBook }: { onBook: () => void }) {
               Quote on request
             </div>
             <p className="mt-1 text-xs text-muted-foreground">
-              Pricing is confirmed after AquaWash Services reviews your request.
+              Pricing is confirmed after AquaWash Kensington reviews your request.
             </p>
 
             <div className="mt-6 space-y-2 text-sm">
@@ -439,13 +440,14 @@ function Index() {
               <a href="#" className="flex items-center gap-2.5">
                 <div className="flex h-11 w-11 items-center justify-center overflow-hidden rounded-xl bg-white shadow-card">
                   <img
-                    src={aquaWashLogo}
-                    alt="AquaWash Services"
+                    src={aquaWashIcon}
+                    alt="AquaWash Kensington"
                     className="h-10 w-10 object-contain"
                   />
                 </div>
                 <span className="text-base font-bold leading-tight text-deep-blue sm:text-lg">
-                  Aqua<span className="text-aqua">Wash</span>
+                  Aqua<span className="text-aqua">Wash</span>{" "}
+                  <span className="font-semibold text-deep-blue/80">Kensington</span>
                 </span>
               </a>
 
@@ -527,7 +529,7 @@ function Index() {
             Professional <span className="text-aqua">Laundry Care</span>
           </h1>
           <p className="mx-auto mt-5 max-w-2xl text-lg text-muted-foreground">
-            Request laundry services with AquaWash Services. We’ll confirm availability, timing, and
+            Request laundry services with AquaWash Kensington. We’ll confirm availability, timing, and
             your quote.
           </p>
           <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
@@ -665,7 +667,7 @@ function Index() {
         <div className="mx-auto max-w-6xl">
           <div className="text-center">
             <h2 className="text-3xl font-bold text-deep-blue md:text-4xl">
-              Why Choose AquaWash Services
+              Why Choose AquaWash Kensington
             </h2>
             <p className="mt-3 text-muted-foreground">Care you can feel in every fold.</p>
           </div>
@@ -750,7 +752,7 @@ function Index() {
                     />
                     <div className="absolute inset-x-0 top-0 flex items-center gap-2 bg-gradient-to-b from-black/60 to-transparent p-3">
                       <div className="flex h-8 w-8 items-center justify-center rounded-full bg-white/95">
-                        <img src={aquaWashLogo} alt="" className="h-6 w-6" aria-hidden />
+                        <img src={aquaWashIcon} alt="" className="h-6 w-6" aria-hidden />
                       </div>
                       <span className="text-xs font-semibold text-white">{item.handle}</span>
                     </div>
@@ -808,10 +810,13 @@ function Index() {
 
         <div className="relative mx-auto max-w-7xl">
           <div className="mb-8 flex items-center justify-center">
-            {/* <span className="inline-flex items-center gap-2 rounded-full border border-card/40 bg-card/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-wide text-primary-foreground">
-              <Sparkles className="h-3.5 w-3.5 text-primary-foreground/90" aria-hidden />
-              Local Franchise Information
-            </span> */}
+            <div className="rounded-2xl bg-white/95 px-5 py-3 shadow-card">
+              <img
+                src={aquaWashLogo}
+                alt="AquaWash Kensington"
+                className="h-16 w-auto object-contain sm:h-20"
+              />
+            </div>
           </div>
 
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
@@ -881,7 +886,7 @@ function Index() {
                 rel="noopener noreferrer"
                 className="font-semibold text-primary-foreground transition-colors hover:text-card"
               >
-                AquaWash Services
+                AquaWash Kensington
               </a>
             </p>
             <p className="mt-2">Policies and service terms will be published here before launch.</p>

@@ -31,35 +31,35 @@ export const Route = createRootRoute({
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "AquaWash Services | Laundry Care in Kensington" },
+      { title: "AquaWash Kensington | Laundry Care in Kensington" },
       {
         name: "description",
         content:
-          "AquaWash Services provides professional laundry care from Kensington, Victoria. Fresh. Reliable. Professional.",
+          "AquaWash Kensington provides professional laundry care from Kensington, Victoria. Fresh. Reliable. Professional.",
       },
-      { name: "author", content: "AquaWash Services" },
+      { name: "author", content: "AquaWash Kensington" },
       {
         name: "keywords",
         content:
-          "laundry service, wash dry fold, ironing, Kensington, Melbourne, AquaWash Services",
+          "laundry service, wash dry fold, ironing, Kensington, Melbourne, AquaWash Kensington",
       },
-      { property: "og:title", content: "AquaWash Services | Fresh. Reliable. Professional." },
+      { property: "og:title", content: "AquaWash Kensington | Fresh. Reliable. Professional." },
       {
         property: "og:description",
-        content: "Professional laundry care from AquaWash Services in Kensington, Victoria.",
+        content: "Professional laundry care from AquaWash Kensington in Kensington, Victoria.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://aquawashservices.com.au" },
-      { property: "og:site_name", content: "AquaWash Services" },
+      { property: "og:site_name", content: "AquaWash Kensington" },
       { property: "og:locale", content: "en_AU" },
       { name: "twitter:card", content: "summary" },
       {
         name: "twitter:title",
-        content: "AquaWash Services | Fresh. Reliable. Professional.",
+        content: "AquaWash Kensington | Fresh. Reliable. Professional.",
       },
       {
         name: "twitter:description",
-        content: "Professional laundry care from AquaWash Services in Kensington, Victoria.",
+        content: "Professional laundry care from AquaWash Kensington in Kensington, Victoria.",
       },
     ],
     links: [

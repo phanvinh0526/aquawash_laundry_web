@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 #
-# AquaWash Services — VPS deployment script (no Docker)
+# AquaWash Kensington — VPS deployment script (no Docker)
 #
 # Deploys the app natively on a VPS: Node.js + systemd + nginx, no containers.
 #
